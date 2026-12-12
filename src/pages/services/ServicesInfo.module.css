@@ -1,0 +1,27 @@
+.info {
+  max-width: 1164px;
+  margin: 0 auto;
+  padding: 50px 0 140px;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.info h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+  color: #061e78;
+}
+
+.block {
+  margin: 28px 0;
+}
+
+.block h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.block ul {
+  padding-left: 30px;
+}
