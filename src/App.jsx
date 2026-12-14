@@ -5,6 +5,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 // layouts
 import MainLayout from "./layouts/MainLayout";
+import Price from "./pages/Price/Price";
 
 // Pages
 
@@ -33,7 +34,7 @@ function App() {
         },
         {
           path: "/price",
-          element: <h1>Price Page</h1>,
+          element: <Price/>,
         },
         {
           path: "*",
