@@ -1,0 +1,177 @@
+.wrapper {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.banner {
+  background: linear-gradient(135deg, #00167a 0%, #021d94 60%, #011369 100%);
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 55px 65px 0 65px;
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.box1 {
+  max-width: 560px;
+  padding-bottom: 55px;
+  z-index: 2;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 20px 0;
+  letter-spacing: -0.5px;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #d6def5;
+  margin: 0 0 32px 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: #0ec896;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0bb386;
+  transform: translateY(-2px);
+}
+
+.phone {
+  font-size: 15px;
+  color: #d6def5;
+}
+
+.phone a {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.phone a:hover {
+  text-decoration: underline;
+}
+
+.box2 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+  align-self: flex-end;
+}
+
+.doctorImg {
+  width: 390px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+.circle1 {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(35, 166, 213, 0.35) 0%, rgba(0, 22, 122, 0) 70%);
+  border-radius: 50%;
+  bottom: 20px;
+  left: -90px;
+  z-index: 1;
+}
+
+.circle2 {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.3) 0%, rgba(0, 22, 122, 0) 70%);
+  border-radius: 50%;
+  top: 25px;
+  right: 20px;
+  z-index: 1;
+}
+
+@media (max-width: 960px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 45px 30px 0 30px;
+  }
+
+  .box1 {
+    max-width: 100%;
+    padding-bottom: 30px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .box2 {
+    align-self: center;
+  }
+
+  .doctorImg {
+    width: 310px;
+  }
+}
+
+@media (max-width: 520px) {
+  .title {
+    font-size: 25px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+.box2 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+  align-self: flex-end;
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.doctorImg {
+  width: 780px;
+  max-width: none;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 2;
+}

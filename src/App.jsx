@@ -5,6 +5,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 // layouts
 import MainLayout from "./layouts/MainLayout";
+import Home from "./pages/Home/Home";
 
 // Pages
 
@@ -17,7 +18,7 @@ function App() {
       children: [
         {
           path: "/",
-          element: <h1>Home</h1>,
+          element: <Home />,
         },
         {
           path: "/service",
