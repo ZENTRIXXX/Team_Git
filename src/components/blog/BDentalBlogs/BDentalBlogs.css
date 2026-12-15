@@ -1,0 +1,88 @@
+
+.dentalBlogs {
+  width: 100%;
+  padding: 40px 20px 20px;
+  background: #f2fcf9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dentalBlogs h2 {
+  color: #102d70;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.25;
+  padding-bottom: 38px;
+}
+
+.blogsGrid {
+  width: 100%;
+  max-width: 700px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.blogCard {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 9px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.blogCard img {
+  width: 100%;
+  height: 138px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.blogDate {
+  color: #111111;
+  font-size: 8px;
+  padding-top: 10px;
+}
+
+.blogCard h3 {
+  color: #102d70;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  padding-top: 7px;
+  padding-bottom: 18px;
+}
+
+.blogCard a {
+  color: #102d70;
+  text-decoration: none;
+  font-size: 9px;
+  font-weight: 600;
+  margin-top: auto;
+  padding-bottom: 3px;
+}
+
+.blogCard a span {
+  padding-left: 4px;
+}
+
+.seeMore {
+  background: transparent;
+  border: 1px solid #102d70;
+  color: #102d70;
+  border-radius: 7px;
+  padding: 8px 23px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+.seeMore:hover {
+  background: #102d70;
+  color: white;
+}
